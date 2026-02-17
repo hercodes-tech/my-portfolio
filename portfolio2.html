@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fdfdfd;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: black;
+      color: white;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav ul li {
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px 40px;
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      background: black;
+      color: white;
+      border: none;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    /* Sections */
+    section {
+      padding: 50px 40px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    /* Projects */
+    .projects {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      width: 250px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+      text-align: center;
+      background: white;
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .card button {
+      margin: 10px;
+      padding: 8px 15px;
+      background: black;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* Skills */
+    .skills {
+      max-width: 500px;
+      margin: auto;
+    }
+
+    .skill {
+      margin-bottom: 15px;
+    }
+
+    .bar {
+      height: 10px;
+      background: #ddd;
+      border-radius: 5px;
+    }
+
+    .fill {
+      height: 10px;
+      background: black;
+      border-radius: 5px;
+    }
+
+    /* Contact */
+    form {
+      max-width: 400px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: black;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h3>DIRGHA SHARMA</h3>
+    <ul>
+      <li>Home</li>
+      <li>About</li>
+      <li>Projects</li>
+      <li>Skills</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div>
+      <h1>Hi, I am Dirgha sharma</h1>
+      <p>BCA Student | Web Developer</p>
+      <button class="btn">View Projects</button>
+    </div>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW4aDrtn8FFk9DjrybiqR2U-8sHXJ_xtmjhA&s" alt="my photo">
+  </section>
+
+  <!-- About -->
+  <section>
+    <h2>About Me</h2>
+    <p style="max-width:600px; margin:auto; text-align:center;">
+      I am a BCA student passionate about front-end development. 
+      I love creating clean and responsive websites using HTML and CSS. 
+      Currently looking for internship opportunities to grow my skills.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section>
+    <h2>My Projects</h2>
+
+    <div class="projects">
+
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150">
+        <h4>Makeup Website</h4>
+        <button>View</button>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150">
+        <h4>Portfolio Website</h4>
+        <button>View</button>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150">
+        <h4>Landing Page</h4>
+        <button>View</button>
+      </div>
+
+      <div class="card">
+        <a href="form2.html">
+        <img src="https://cdn.prod.website-files.com/5eff9c5e4dba181f8aa2d1e0/67229992685067df2e6834a1_10.28.2024%206%20Ways%20Citizen%20Developers%20Can%20Brand%20Forms-Thumbnail.jpg">
+        <h4>Form Design</h4>
+        <button>View</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>My Skills</h2>
+
+    <div class="skills">
+
+      <div class="skill">
+        <p>HTML</p>
+        <div class="bar"><div class="fill" style="width:90%"></div></div>
+      </div>
+
+      <div class="skill">
+        <p>CSS</p>
+        <div class="bar"><div class="fill" style="width:80%"></div></div>
+      </div>
+
+      <div class="skill">
+        <p>Flexbox</p>
+        <div class="bar"><div class="fill" style="width:70%"></div></div>
+      </div>
+
+      <div class="skill">
+        <p>Responsive Design</p>
+        <div class="bar"><div class="fill" style="width:60%"></div></div>
+      </div>
+
+    </div>
+  </section>
+
+ <footer>
+<h2 style="text-align:center;
+color:white;"> contact me </h2>
+<ul style="display-flex;">
+<li>📞-8824999441 </li>
+<li>✉️- dirghasharma20@gmail.com</li>
+</ul>
+</footer>
+
+  </body>
+</html>
